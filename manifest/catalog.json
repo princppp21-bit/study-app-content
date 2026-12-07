@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": "2026.12.07-test.1",
+  "updatedAt": "2026-12-07T12:55:00.000Z",
+  "classes": [9, 10],
+  "subjects": [
+    {
+      "id": "remote_subj_c9_sample",
+      "classId": "9",
+      "order": 1,
+      "title": {
+        "en": "Remote Sync Verification — Sample Subject (Class 9)",
+        "hi": "दूरस्थ सिंक सत्यापन — नमूना विषय (कक्षा 9)"
+      },
+      "summary": {
+        "en": "End-to-end static CDN verification subject (not CBSE syllabus).",
+        "hi": "एंड-टू-एंड स्टैटिक CDN सत्यापन विषय (CBSE पाठ्यक्रम नहीं)।"
+      }
+    },
+    {
+      "id": "remote_subj_c10_sample",
+      "classId": "10",
+      "order": 1,
+      "title": {
+        "en": "Remote Sync Verification — Sample Subject (Class 10)",
+        "hi": "दूरस्थ सिंक सत्यापन — नमूना विषय (कक्षा 10)"
+      },
+      "summary": {
+        "en": "End-to-end static CDN verification subject for Class 10 (not CBSE syllabus).",
+        "hi": "कक्षा 10 के लिए स्टैटिक CDN सत्यापन विषय (CBSE पाठ्यक्रम नहीं)।"
+      }
+    }
+  ],
+  "chapters": [
+    {
+      "id": "remote_chap_c9_ch01",
+      "subjectId": "remote_subj_c9_sample",
+      "classId": "9",
+      "order": 1,
+      "title": {
+        "en": "Remote Sync Test — Chapter 1 (Notes, PDF & Mind Map)",
+        "hi": "दूरस्थ सिंक परीक्षण — अध्याय 1 (नोट्स, PDF और माइंड मैप)"
+      },
+      "summary": {
+        "en": "Tests remote Markdown + KaTeX, English-only PDF fallback, and Mind Map SVG loading.",
+        "hi": "दूरस्थ मार्कडाउन + KaTeX, अंग्रेज़ी-मात्र PDF फ़ॉलबैक और माइंड मैप लोडिंग की जाँच।"
+      }
+    },
+    {
+      "id": "remote_chap_c10_ch01",
+      "subjectId": "remote_subj_c10_sample",
+      "classId": "10",
+      "order": 1,
+      "title": {
+        "en": "Remote Sync Test — Chapter 1 (Quick Note)",
+        "hi": "दूरस्थ सिंक परीक्षण — अध्याय 1 (त्वरित नोट)"
+      },
+      "summary": {
+        "en": "Verifies Class 10 remote catalog sync and bilingual search indexing.",
+        "hi": "कक्षा 10 के लिए दूरस्थ कैटलॉग सिंक और द्विभाषी खोज की जाँच।"
+      }
+    }
+  ],
+  "resources": [
+    {
+      "id": "remote_res_c9_full_notes",
+      "classId": "9",
+      "subjectId": "remote_subj_c9_sample",
+      "chapterId": "remote_chap_c9_ch01",
+      "topicId": null,
+      "order": 1,
+      "type": "full_notes",
+      "format": "markdown",
+      "title": {
+        "en": "Remote Sync Test — Full Notes (EN & HI)",
+        "hi": "दूरस्थ सिंक परीक्षण — विस्तृत नोट्स (EN व HI)"
+      },
+      "summary": {
+        "en": "Sample Markdown document with inline and block KaTeX math/chemistry formulas and a table.",
+        "hi": "इनलाइन व ब्लॉक KaTeX गणित/रसायन सूत्रों और तालिका के साथ नमूना मार्कडाउन दस्तावेज़।"
+      },
+      "keywords": {
+        "en": ["remote sync", "katex", "markdown", "verification"],
+        "hi": ["दूरस्थ सिंक", "मार्कडाउन", "सत्यापन"]
+      },
+      "languageVariants": {
+        "en": {
+          "assetPath": "content/class-9/sample-subject/ch-01/full-notes.en.md"
+        },
+        "hi": {
+          "assetPath": "content/class-9/sample-subject/ch-01/full-notes.hi.md"
+        }
+      }
+    },
+    {
+      "id": "remote_res_c9_short_notes",
+      "classId": "9",
+      "subjectId": "remote_subj_c9_sample",
+      "chapterId": "remote_chap_c9_ch01",
+      "topicId": null,
+      "order": 2,
+      "type": "short_notes",
+      "format": "markdown",
+      "title": {
+        "en": "Remote Sync Test — Short Notes",
+        "hi": "दूरस्थ सिंक परीक्षण — संक्षिप्त नोट्स"
+      },
+      "summary": {
+        "en": "Concise remote Markdown revision summary.",
+        "hi": "संक्षिप्त दूरस्थ मार्कडाउन दोहराव सारांश।"
+      },
+      "keywords": {
+        "en": ["short notes", "remote", "summary"],
+        "hi": ["संक्षिप्त नोट्स", "सारांश"]
+      },
+      "languageVariants": {
+        "en": {
+          "assetPath": "content/class-9/sample-subject/ch-01/short-notes.en.md"
+        },
+        "hi": {
+          "assetPath": "content/class-9/sample-subject/ch-01/short-notes.hi.md"
+        }
+      }
+    },
+    {
+      "id": "remote_res_c9_pdf",
+      "classId": "9",
+      "subjectId": "remote_subj_c9_sample",
+      "chapterId": "remote_chap_c9_ch01",
+      "topicId": null,
+      "order": 3,
+      "type": "pdf",
+      "format": "pdf",
+      "title": {
+        "en": "Remote Sync Test — Sample PDF (English Only)",
+        "hi": "दूरस्थ सिंक परीक्षण — नमूना PDF (केवल अंग्रेज़ी)"
+      },
+      "summary": {
+        "en": "English-only technical test PDF to verify remote Hindi-to-English fallback.",
+        "hi": "दूरस्थ हिन्दी-से-अंग्रेज़ी फ़ॉलबैक सत्यापित करने हेतु केवल अंग्रेज़ी तकनीकी टेस्ट PDF।"
+      },
+      "keywords": {
+        "en": ["pdf", "fallback", "pinch zoom"],
+        "hi": ["पीडीएफ", "फ़ॉलबैक"]
+      },
+      "languageVariants": {
+        "en": {
+          "assetPath": "content/class-9/sample-subject/ch-01/sample-doc.en.pdf",
+          "pages": 2
+        }
+      }
+    },
+    {
+      "id": "remote_res_c9_mindmap",
+      "classId": "9",
+      "subjectId": "remote_subj_c9_sample",
+      "chapterId": "remote_chap_c9_ch01",
+      "topicId": null,
+      "order": 4,
+      "type": "mind_map",
+      "format": "svg",
+      "title": {
+        "en": "Remote Sync Test — Mind Map (SVG)",
+        "hi": "दूरस्थ सिंक परीक्षण — माइंड मैप (SVG)"
+      },
+      "summary": {
+        "en": "Vector architecture test diagram fetched remotely.",
+        "hi": "दूरस्थ रूप से लोड किया जाने वाला वेक्टर आर्किटेक्चर परीक्षण आरेख।"
+      },
+      "keywords": {
+        "en": ["mind map", "svg", "diagram"],
+        "hi": ["माइंड मैप", "आरेख"]
+      },
+      "languageVariants": {
+        "en": {
+          "assetPath": "content/class-9/sample-subject/ch-01/sample-map.svg",
+          "alt": "Remote Sync Test Mind Map Diagram"
+        }
+      }
+    },
+    {
+      "id": "remote_res_c10_quick_note",
+      "classId": "10",
+      "subjectId": "remote_subj_c10_sample",
+      "chapterId": "remote_chap_c10_ch01",
+      "topicId": null,
+      "order": 1,
+      "type": "short_notes",
+      "format": "markdown",
+      "title": {
+        "en": "Remote Sync Test — Class 10 Quick Note",
+        "hi": "दूरस्थ सिंक परीक्षण — कक्षा 10 त्वरित नोट"
+      },
+      "summary": {
+        "en": "Class 10 remote Markdown & KaTeX verification sample.",
+        "hi": "कक्षा 10 दूरस्थ मार्कडाउन और KaTeX सत्यापन नमूना।"
+      },
+      "keywords": {
+        "en": ["class 10", "remote", "quick note"],
+        "hi": ["कक्षा 10", "त्वरित नोट"]
+      },
+      "languageVariants": {
+        "en": {
+          "assetPath": "content/class-10/sample-subject/ch-01/quick-note.en.md"
+        },
+        "hi": {
+          "assetPath": "content/class-10/sample-subject/ch-01/quick-note.hi.md"
+        }
+      }
+    }
+  ]
+}

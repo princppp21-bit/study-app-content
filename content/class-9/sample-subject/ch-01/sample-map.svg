@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-label="Technical Preview Mind Map Diagram">
+  <rect width="960" height="600" rx="16" fill="#f7f6f2" />
+  <rect x="16" y="16" width="928" height="568" rx="12" fill="#ffffff" stroke="#d8d5cc" stroke-width="2" />
+
+  <text x="480" y="54" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#5a4a2e">
+    TECHNICAL PREVIEW MIND MAP — SAMPLE ARCHITECTURE DIAGRAM (NOT CBSE SYLLABUS)
+  </text>
+
+  <!-- Connector lines -->
+  <path d="M 480 270 C 370 270, 320 175, 250 175" fill="none" stroke="#84a98c" stroke-width="3" />
+  <path d="M 480 270 C 370 270, 320 390, 250 390" fill="none" stroke="#84a98c" stroke-width="3" />
+  <path d="M 480 270 C 590 270, 640 175, 710 175" fill="none" stroke="#84a98c" stroke-width="3" />
+  <path d="M 480 270 C 590 270, 640 390, 710 390" fill="none" stroke="#84a98c" stroke-width="3" />
+
+  <!-- Sub-branches -->
+  <line x1="150" y1="175" x2="105" y2="125" stroke="#b8b3a6" stroke-width="2" />
+  <line x1="150" y1="175" x2="105" y2="225" stroke="#b8b3a6" stroke-width="2" />
+  <line x1="810" y1="175" x2="855" y2="125" stroke="#b8b3a6" stroke-width="2" />
+  <line x1="810" y1="175" x2="855" y2="225" stroke="#b8b3a6" stroke-width="2" />
+
+  <!-- Center Root Node -->
+  <rect x="370" y="228" width="220" height="84" rx="12" fill="#3d5a45" />
+  <text x="480" y="264" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">
+    Study App Core
+  </text>
+  <text x="480" y="288" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#e7ede8">
+    Pinch • Pan • Fullscreen Test
+  </text>
+
+  <!-- Branch 1: Top Left -->
+  <rect x="130" y="140" width="170" height="70" rx="10" fill="#e7ede8" stroke="#3d5a45" stroke-width="2" />
+  <text x="215" y="170" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#252825">
+    1. Content Tree
+  </text>
+  <text x="215" y="192" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#545954">
+    Class → Subject → Chapter
+  </text>
+
+  <rect x="40" y="95" width="110" height="44" rx="8" fill="#efebe1" stroke="#b8b3a6" stroke-width="1.5" />
+  <text x="95" y="122" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#252825">
+    Class 9 &amp; 10
+  </text>
+
+  <rect x="40" y="205" width="110" height="44" rx="8" fill="#efebe1" stroke="#b8b3a6" stroke-width="1.5" />
+  <text x="95" y="232" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#252825">
+    EN / हिंदी Meta
+  </text>
+
+  <!-- Branch 2: Bottom Left -->
+  <rect x="130" y="355" width="170" height="70" rx="10" fill="#e7ede8" stroke="#3d5a45" stroke-width="2" />
+  <text x="215" y="385" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#252825">
+    2. Local Storage
+  </text>
+  <text x="215" y="407" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#545954">
+    IndexedDB + Preferences
+  </text>
+
+  <!-- Branch 3: Top Right -->
+  <rect x="660" y="140" width="170" height="70" rx="10" fill="#e7ede8" stroke="#3d5a45" stroke-width="2" />
+  <text x="745" y="170" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#252825">
+    3. Three Viewers
+  </text>
+  <text x="745" y="192" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#545954">
+    PDF • Markdown • Mind Map
+  </text>
+
+  <rect x="810" y="95" width="110" height="44" rx="8" fill="#efebe1" stroke="#b8b3a6" stroke-width="1.5" />
+  <text x="865" y="122" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#252825">
+    KaTeX Local
+  </text>
+
+  <rect x="810" y="205" width="110" height="44" rx="8" fill="#efebe1" stroke="#b8b3a6" stroke-width="1.5" />
+  <text x="865" y="232" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#252825">
+    PDF.js Canvas
+  </text>
+
+  <!-- Branch 4: Bottom Right -->
+  <rect x="660" y="355" width="170" height="70" rx="10" fill="#e7ede8" stroke="#3d5a45" stroke-width="2" />
+  <text x="745" y="385" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#252825">
+    4. Android Shell
+  </text>
+  <text x="745" y="407" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#545954">
+    Safe Area + Back Stack
+  </text>
+
+  <text x="480" y="545" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#545954">
+    Gestures: Pinch with two fingers to zoom • Drag to pan • Double-tap to toggle 2× zoom
+  </text>
+</svg>

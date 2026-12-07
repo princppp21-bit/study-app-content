@@ -1,0 +1,60 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 498 >>
+stream
+BT
+/F2 18 Tf 50 770 Td (Phase 0 Technical Verification PDF - Page 1 of 2) Tj
+/F1 12 Tf 0 -36 Td (Purpose: Verify offline PDF.js canvas rendering, page navigation, and zoom.) Tj
+0 -22 Td (Notice: This is a technical test artifact, NOT CBSE syllabus content.) Tj
+0 -30 Td (Test Checklist:) Tj
+0 -20 Td (1. Confirm Page 1 renders sharply on mobile WebView canvas.) Tj
+0 -20 Td (2. Tap Next Page to load Page 2 of 2.) Tj
+0 -20 Td (3. Test Zoom In and Zoom Out controls inside the Capacitor APK.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 6 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 333 >>
+stream
+BT
+/F2 18 Tf 50 770 Td (Phase 0 Technical Verification PDF - Page 2 of 2) Tj
+/F1 12 Tf 0 -36 Td (Page 2 Confirmation: Multi-page navigation in PDF.js succeeded.) Tj
+0 -22 Td (Origin Check: Loaded from local app bundle with zero external URLs.) Tj
+0 -22 Td (Notice: Technical test PDF only - no fabricated educational content.) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000805 00000 n 
+0000000941 00000 n 
+0000001324 00000 n 
+0000001394 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+1469
+%%EOF
